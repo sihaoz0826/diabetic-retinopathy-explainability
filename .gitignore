@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data / models
+*.pth
+*.pt
+*.h5
+data/
+dataset/
+
+# Env
+.env
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
